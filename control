@@ -1,0 +1,1 @@
+Package: com.yourname.ipados15clock Name: iPadOS 15 LockClock Version: 1.0.0 Architecture: iphoneos-arm64 Description: 恢復 iPadOS 16 鎖屏時鐘為 iPadOS 15 經典樣式，支援多款 iPad 解析度預設、鎖頭圖示及勿擾模式位置修正。 Maintainer: Developer Author: Developer Section: Tweaks Depends: mobilesubstrate (>= 0.9.5000), preferenceloader 
