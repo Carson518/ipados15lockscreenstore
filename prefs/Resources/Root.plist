@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>基本設定 (General)</string>
+			<key>footerText</key>
+			<string>開啟後將把 iPadOS 16 鎖屏時鐘恢復為 iPadOS 15 經典細體樣式，並恢復 Face ID 鎖頭及調整勿擾模式位置。</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.yourname.ipados15clock</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>啟用插件 (Enable Tweak)</string>
+			<key>PostNotification</key>
+			<string>com.yourname.ipados15clock/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>iPad 機型解析度與間距預設</string>
+			<key>footerText</key>
+			<string>選擇您的 iPad 型號以套用最佳字體大小、直橫向間距以及是否顯示頂部鎖頭圖示。</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>defaults</key>
+			<string>com.yourname.ipados15clock</string>
+			<key>key</key>
+			<string>ipadModel</string>
+			<key>label</key>
+			<string>iPad 機型 (iPad Model)</string>
+			<key>PostNotification</key>
+			<string>com.yourname.ipados15clock/ReloadPrefs</string>
+			<key>validTitles</key>
+			<array>
+				<string>自動偵測 (Auto Detect)</string>
+				<string>iPad Air 3 / Pro 10.5"</string>
+				<string>iPad 6 / Pro 9.7"</string>
+				<string>iPad 7 / iPad 8 / iPad 9</string>
+				<string>iPad mini 5</string>
+				<string>iPad Pro 11" (1/2/3/4 代)</string>
+				<string>iPad Pro 12.9" (3/4/5/6 代)</string>
+				<string>iPad Pro 12.9" (1/2 代)</string>
+				<string>iPad mini 6</string>
+				<string>iPad Air 4 / Air 5</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>2</integer>
+				<integer>3</integer>
+				<integer>4</integer>
+				<integer>5</integer>
+				<integer>6</integer>
+				<integer>7</integer>
+				<integer>8</integer>
+				<integer>9</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>action</key>
+			<string>respringDevice</string>
+			<key>label</key>
+			<string>註銷主畫面以完全套用 (Respring)</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>iPadOS 15 鎖屏時鐘</string>
+</dict>
+</plist>
